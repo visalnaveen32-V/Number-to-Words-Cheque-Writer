@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Number to Words &amp; Cheque Writer</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<h1>Number to Words &amp; Cheque Writer</h1>
+<div class="form">
+  <label>Payee Name <input id="payee" maxlength="50"></label>
+  <label>Date <input id="date" type="date"></label>
+  <label>Amount (₹) <input id="amount" inputmode="decimal"></label>
+  <label class="check"><input id="acpayee" type="checkbox"> A/c Payee only</label>
+  <p id="error"></p>
+  <button id="write">Write Cheque</button> <button id="print">Print</button> <button id="clear">Clear</button>
+</div>
+<div id="cheque">
+  <div id="cross" hidden>A/C PAYEE ONLY</div>
+  <div class="right">Date: <span id="cDate"></span></div>
+  <p>Pay <span id="cPayee" class="line"></span></p>
+  <p>Rupees <span id="cWords" class="line"></span></p>
+  <div class="box">₹ <span id="cFigure"></span></div>
+  <div class="right sign">Authorised Signatory</div>
+</div>
+<script src="script.js"></script>
+</body></html>
